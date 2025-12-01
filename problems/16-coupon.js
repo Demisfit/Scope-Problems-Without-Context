@@ -15,7 +15,13 @@ console.log(twentyPercent([10, 20, 30])); // [ 8, 16, 24 ]
 
 ***********************************************************************/
 function coupon(discount) {
-  // Your code here
+  return function(array){
+  let discounted = array.map(function(ele){
+    let res = ele * discount;
+      return ele - res;
+  })
+  return discounted;
+} // Your code here
 }
 
 /**************DO NOT MODIFY ANYTHING UNDER THIS  LINE*****************/

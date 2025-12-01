@@ -43,7 +43,17 @@ AFTER YOU ARE FINISHED WITH THIS PROBLEM, ASK FOR A CODE REVIEW
 ***********************************************************************/
 
 function curriedSum(numArgs) {
-  // Your code here
+  let numbers = [];
+
+  return _curriedSum = (num) => {
+    numbers.push(num);
+
+    if(numbers.length === numArgs){
+      return numbers.reduce((acc, n) => acc + n);
+    }
+    return _curriedSum;
+  }
+   // Your code here
 }
 /**************DO NOT MODIFY ANYTHING UNDER THIS  LINE*****************/
 try {

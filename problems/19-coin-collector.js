@@ -25,6 +25,20 @@ Example 3:
 
 ***********************************************************************/
 function coinCollector(numCoins) {
+  let collected = [];
+
+  return coinAdder = (coin) => {
+    numCoins--;
+    collected.push(coin);
+
+    if(numCoins === 0){
+        return collected;
+    } else{
+      return coinCollector(numCoins);
+    }
+  };
+
+
   // Your code here
 }
 

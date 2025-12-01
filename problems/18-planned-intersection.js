@@ -16,8 +16,9 @@ console.log(fame(["a", "f", "z", "b"])); // returns [ 'f', 'a' ]
 *******************************************************************************/
 
 function plannedIntersect(firstArr) {
+  return (secondArr) => secondArr.filter(ele =>  firstArr.includes(ele));
+  }
   // Your code here
-}
 
 /**************DO NOT MODIFY ANYTHING UNDER THIS  LINE*************************/
 try {

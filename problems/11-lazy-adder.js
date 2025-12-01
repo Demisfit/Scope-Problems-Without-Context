@@ -23,6 +23,7 @@ AFTER YOU ARE FINISHED WITH THIS PROBLEM, ASK FOR A CODE REVIEW
 ***********************************************************************/
 
 function lazyAdder(firstNum) {
+  return (secondNum) => (ThirdNum) => firstNum + secondNum + ThirdNum;
   // Your code here
 }
 
